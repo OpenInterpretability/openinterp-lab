@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+oilab_runs/
+.DS_Store
+build/
+dist/
